@@ -2,6 +2,20 @@
 
 Aplicación de escritorio con un reloj personalizable y un panel de recursos que aparece al pasar el cursor. En el reloj, el clic izquierdo abre **Personalizar** y arrastrar desde el centro lo mueve. Los tiradores laterales ajustan el ancho, el inferior ajusta la altura y las esquinas cambian ambas dimensiones.
 
+## Capturas
+
+### Reloj de escritorio
+
+![Reloj en estilo flip con la fecha debajo](docs/capturas/reloj.png)
+
+### Panel de recursos
+
+![Panel expandido con batería, RAM, CPU, disco, red y aplicaciones con mayor consumo](docs/capturas/recursos.png)
+
+### Menú de personalización
+
+![Pestaña Tipografía con estilos de reloj y ajustes de fuente, grosor, alto y ancho](docs/capturas/personalizar.png)
+
 ## Descargar y usar
 
 [Descargar el reloj para Windows (.exe)](https://github.com/Leonel-Flores1704/RelojDeEscritorio/releases/latest/download/RelojDeEscritorio.exe). Guarda el archivo y ábrelo con doble clic. Requiere Windows con .NET Framework 4.8 y WPF.
